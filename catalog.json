@@ -441,18 +441,22 @@
     },
     {
       "id": "discoverresonite",
-      "name": "Discover.Resonite",
-      "section": "community",
+      "name": "ResoniteDiscovery",
+      "section": "endorsed",
       "category": "Dashboard",
       "author": "LongerNights",
-      "summary": "Find sessions and worlds to join from inside Resonite.",
-      "description": "Find sessions and worlds to join from inside Resonite.",
+      "summary": "Replaces the dash's Worlds tab with a richer one for finding worlds and sessions.",
+      "description": "Replaces the dash's **Worlds** tab with a new one for finding worlds and sessions, with favorites, lists, tags, history and saved views kept per account. Needs ResoniteModLoader 5.0.1.2 or newer. Remove the mod and the stock Worlds tab comes back unchanged.",
       "repo": "LongerNights/ResoniteDiscovery",
       "asset": "Discover.Resonite.dll",
       "file": "Discover.Resonite.dll",
-      "rmlName": "Discover.Resonite",
+      "rmlName": "ResoniteDiscovery",
       "assembly": "Discover.Resonite",
-      "kind": "mod"
+      "kind": "mod",
+      "tags": [
+        "worlds",
+        "sessions"
+      ]
     },
     {
       "id": "enumdropdown",
@@ -982,17 +986,21 @@
     {
       "id": "stashlight",
       "name": "StashLight",
-      "section": "community",
-      "category": "Misc",
+      "section": "endorsed",
+      "category": "Dashboard",
       "author": "LongerNights",
-      "summary": "Adds a fast, in-game search tab for your inventory.",
-      "description": "Adds a fast, in-game search tab for your inventory.",
+      "summary": "Adds a Search tab to the dash that finds anything in your inventory as you type.",
+      "description": "Adds a **Search** tab to the dash. It keeps an index of your inventory and group inventories in memory, so results appear as you type, with thumbnails, type filters and a details pane. Double-click to spawn an item, equip an avatar or open a world. Runs entirely in the game, with no outside server.",
       "repo": "LongerNights/StashLight",
       "asset": "StashLight.dll",
       "file": "StashLight.dll",
       "rmlName": "StashLight",
       "assembly": "StashLight",
-      "kind": "mod"
+      "kind": "mod",
+      "tags": [
+        "inventory",
+        "search"
+      ]
     },
     {
       "id": "stoptouchingmyeyeballs",
