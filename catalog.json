@@ -200,6 +200,25 @@
       "kind": "mod"
     },
     {
+      "id": "crowdcontrol",
+      "name": "CrowdControl",
+      "section": "endorsed",
+      "category": "Optimization",
+      "author": "LongerNights",
+      "summary": "Hides far-away or heavy avatars on your side only, to keep crowded sessions smooth.",
+      "description": "Culls other users' avatars on your side only, by distance or performance rating. Culled avatars get a simple local placeholder, and their body tracking, bones, ProtoFlux and audio are limited to save frame time in crowded sessions. Nothing changes for anyone else.",
+      "repo": "LongerNights/CrowdControl",
+      "asset": "CrowdControl.dll",
+      "file": "CrowdControl.dll",
+      "rmlName": "CrowdControl",
+      "assembly": "CrowdControl",
+      "kind": "mod",
+      "tags": [
+        "fps",
+        "crowds"
+      ]
+    },
+    {
       "id": "resonitemodsettings",
       "name": "ResoniteModSettings",
       "section": "endorsed",
