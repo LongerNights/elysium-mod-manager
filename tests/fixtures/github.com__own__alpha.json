@@ -1,0 +1,25 @@
+{
+  "id": 1001,
+  "tag_name": "v1.2.0",
+  "name": "v1.2.0",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-11-01T10:00:00Z",
+  "body": "## Changes\r\n- Faster thing\r\nxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+  "assets": [
+    {
+      "id": 5001,
+      "name": "Alpha.dll",
+      "size": 4,
+      "updated_at": "2026-11-01T10:01:00Z",
+      "browser_download_url": "https://github.com/own/alpha/releases/download/v1.2.0/Alpha.dll"
+    },
+    {
+      "id": 5002,
+      "name": "Alpha-1.2.0.zip",
+      "size": 10,
+      "updated_at": "2026-11-01T10:01:00Z",
+      "browser_download_url": "https://github.com/own/alpha/releases/download/v1.2.0/Alpha-1.2.0.zip"
+    }
+  ]
+}

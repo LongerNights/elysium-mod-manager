@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Elysium Mod Manager resolved.json v1",
+  "type": "object",
+  "required": [
+    "generated",
+    "entries"
+  ],
+  "properties": {
+    "generated": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "version",
+          "tag",
+          "url",
+          "size",
+          "sha256",
+          "publishedAt",
+          "changelog"
+        ],
+        "properties": {
+          "version": {
+            "type": "string"
+          },
+          "tag": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "publishedAt": {
+            "type": "string"
+          },
+          "changelog": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "releaseId": {
+            "type": "integer"
+          },
+          "assetKey": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

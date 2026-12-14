@@ -1,0 +1,13 @@
+{
+  "name": "elysium-catalog",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate": "node tools/validate.mjs catalog.json --resolved resolved.json",
+    "resolve": "node tools/resolve.mjs"
+  }
+}

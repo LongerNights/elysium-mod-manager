@@ -1,0 +1,22 @@
+{
+  "id": 2002,
+  "tag_name": "5.0.5",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-12-02T10:34:25Z",
+  "body": "RML",
+  "assets": [
+    {
+      "id": 1,
+      "name": "ResoniteModLoader.dll",
+      "size": 4,
+      "browser_download_url": "https://github.com/org/Loader/releases/download/5.0.5/ResoniteModLoader.dll"
+    },
+    {
+      "id": 2,
+      "name": "0Harmony.dll",
+      "size": 4,
+      "browser_download_url": "https://github.com/org/Loader/releases/download/5.0.5/0Harmony.dll"
+    }
+  ]
+}

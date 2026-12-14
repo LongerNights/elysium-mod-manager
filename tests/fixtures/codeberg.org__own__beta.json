@@ -1,0 +1,19 @@
+{
+  "id": 77,
+  "tag_name": "latest",
+  "name": "Latest Release",
+  "draft": false,
+  "prerelease": false,
+  "published_at": "2026-08-03T22:48:41+02:00",
+  "body": "",
+  "created_at": "2026-08-03T22:48:41+02:00",
+  "assets": [
+    {
+      "id": 9,
+      "name": "Beta.dll",
+      "size": 4,
+      "created_at": "2026-08-03T22:49:00+02:00",
+      "browser_download_url": "https://codeberg.org/own/beta/releases/download/latest/Beta.dll"
+    }
+  ]
+}

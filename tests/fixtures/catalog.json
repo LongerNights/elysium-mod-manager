@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "loaders": {
+    "rml": {
+      "components": [
+        {
+          "id": "rml",
+          "repo": "org/Loader",
+          "asset": "ResoniteModLoader.dll",
+          "dest": "Libraries/ResoniteModLoader.dll"
+        },
+        {
+          "id": "harmony",
+          "repo": "org/Loader",
+          "asset": "0Harmony.dll",
+          "dest": "rml_libs/0Harmony.dll"
+        }
+      ]
+    }
+  },
+  "categories": [
+    "Performance"
+  ],
+  "presets": [
+    {
+      "id": "p",
+      "name": "P",
+      "mods": [
+        "alpha"
+      ],
+      "default": true
+    }
+  ],
+  "mods": [
+    {
+      "id": "alpha",
+      "name": "Alpha",
+      "section": "endorsed",
+      "category": "Performance",
+      "author": "o",
+      "summary": "s",
+      "repo": "own/alpha",
+      "asset": "re:^Alpha.*\\.dll$",
+      "file": "Alpha.dll",
+      "kind": "mod"
+    },
+    {
+      "id": "beta",
+      "name": "Beta",
+      "section": "community",
+      "category": "Performance",
+      "author": "o",
+      "summary": "s",
+      "repo": "own/beta",
+      "host": "codeberg.org",
+      "asset": "Beta.dll",
+      "file": "Beta.dll",
+      "kind": "mod"
+    }
+  ]
+}

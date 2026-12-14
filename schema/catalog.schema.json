@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://elysium-mods.example/catalog.schema.json",
+  "title": "Elysium Mod Manager catalog v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "loaders",
+    "categories",
+    "presets",
+    "mods"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema": {
+      "const": 1
+    },
+    "loaders": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "components"
+        ],
+        "properties": {
+          "components": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/component"
+            }
+          }
+        }
+      }
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "presets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/preset"
+      }
+    },
+    "mods": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mod"
+      }
+    }
+  },
+  "$defs": {
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "maxLength": 64
+    },
+    "host": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+\\.[a-z]+$",
+      "description": "Release host. Omit for github.com. Any other host is assumed to run a Forgejo/Gitea compatible API (/api/v1)."
+    },
+    "repo": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "asset": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact asset file name, or \"re:<regex>\"."
+    },
+    "component": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "repo",
+        "asset",
+        "dest"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "repo": {
+          "$ref": "#/$defs/repo"
+        },
+        "host": {
+          "$ref": "#/$defs/host"
+        },
+        "asset": {
+          "$ref": "#/$defs/asset"
+        },
+        "dest": {
+          "type": "string",
+          "pattern": "^[^/\\\\:][^\\\\:]*$",
+          "description": "Path relative to the Resonite folder, forward slashes."
+        }
+      }
+    },
+    "preset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "mods"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "mods": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "default": {
+          "type": "boolean"
+        }
+      }
+    },
+    "mod": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "section",
+        "category",
+        "author",
+        "summary",
+        "repo",
+        "asset",
+        "file",
+        "kind"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/slug"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section": {
+          "enum": [
+            "endorsed",
+            "community"
+          ]
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 90
+        },
+        "description": {
+          "type": "string"
+        },
+        "repo": {
+          "$ref": "#/$defs/repo"
+        },
+        "host": {
+          "$ref": "#/$defs/host"
+        },
+        "asset": {
+          "$ref": "#/$defs/asset"
+        },
+        "file": {
+          "type": "string",
+          "pattern": "^[^/\\\\:]+\\.dll$"
+        },
+        "rmlName": {
+          "type": "string"
+        },
+        "assembly": {
+          "type": "string"
+        },
+        "dependencies": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "conflicts": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/slug"
+          }
+        },
+        "kind": {
+          "enum": [
+            "mod",
+            "library"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "icon": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "system": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,70 @@
+name: Resolve catalog
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - catalog.json
+      - schema/**
+      - tools/**
+      - .github/workflows/resolve.yml
+
+# One run at a time, so two runs never race to commit resolved.json.
+concurrency:
+  group: resolve
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  resolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Tests
+        run: node --test tests/*.test.mjs
+      - name: Validate catalog.json
+        run: node tools/validate.mjs catalog.json
+      - name: Resolve releases
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node tools/resolve.mjs
+      - name: Validate resolved.json
+        run: node tools/validate.mjs catalog.json --resolved resolved.json
+      - name: Commit resolved.json if it changed
+        run: |
+          if git diff --quiet -- resolved.json; then
+            echo "resolved.json unchanged"
+          else
+            git config user.name "catalog-resolver"
+            git config user.email "catalog-resolver@users.noreply.github.com"
+            git add resolved.json
+            git commit -m "Update resolved.json"
+            git push
+          fi
+      - name: Build Pages site
+        run: |
+          mkdir _site
+          cp catalog.json resolved.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  pages:
+    needs: resolve
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
