@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T23:55:44.646Z",
+  "generated": "2026-12-14T01:17:37.802Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.6.2.0",
@@ -385,6 +385,17 @@
       "changelog": "# CreateWorldConfig.dll = RML\n# art0007i-CreateWorldConfig-2.0.0.zip = BepisLoader\n\nThe first release of this mod that is compatible with [Resonite](https://resonite.com).\n\n- ⚠ Any release prior to 2.0.0 is for [NeosVR](https://neos.com).",
       "releaseId": 130359609,
       "assetKey": "130359609:136516907:5632:2023-11-20T12:14:18Z"
+    },
+    "crowdcontrol": {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "url": "https://github.com/LongerNights/CrowdControl/releases/download/v0.1.0/CrowdControl.dll",
+      "size": 88064,
+      "sha256": "6f3f320f95deaa12c010b20e45ab7918e4a18f2dd02ae4f65af51e2425eb2458",
+      "publishedAt": "2026-12-14T01:17:07Z",
+      "changelog": "First public release.\n\nCrowdControl culls other users' avatars on your side only, by distance or performance rating. Culled avatars get a local placeholder, and their IK, bones, ProtoFlux and audio are gated to save frame time in crowded sessions. Nothing changes for anyone else.\n\nInstall: put CrowdControl.dll in your Resonite rml_mods folder (needs ResoniteModLoader), or install it from Elysium Mod Manager.",
+      "releaseId": 480978703,
+      "assetKey": "480978703:877210598:88064:2026-12-14T01:17:06Z"
     },
     "custominspectors": {
       "version": "2.2.1",
