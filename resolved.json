@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T01:17:37.802Z",
+  "generated": "2026-12-16T05:28:22.513Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.6.2.0",
@@ -1641,15 +1641,15 @@
       "assetKey": "231804979:272035256:47616:2025-07-11T14:47:06Z"
     },
     "resonitemodularsearch": {
-      "version": "1.3.0-2026.12.11.348",
-      "tag": "v1.3.0-2026.12.11.348",
-      "url": "https://github.com/mpmxyz/ResoniteModularSearch/releases/download/v1.3.0-2026.12.11.348/ResoniteModularSearch.dll",
+      "version": "1.3.0-2026.12.14.1415",
+      "tag": "v1.3.0-2026.12.14.1415",
+      "url": "https://github.com/mpmxyz/ResoniteModularSearch/releases/download/v1.3.0-2026.12.14.1415/ResoniteModularSearch.dll",
       "size": 140288,
-      "sha256": "779e0cd0f94610d690b36552cf7e0f15da53be40781fa468df744c4186cd39a2",
-      "publishedAt": "2026-12-12T06:45:21Z",
-      "changelog": "Automatic rebuild with Resonite 2026.12.11.348",
-      "releaseId": 479231366,
-      "assetKey": "479231366:868962958:140288:2026-12-12T06:45:22Z"
+      "sha256": "5a856e4ccc376229353d12fde7597691fc25f8c7f060556e08baaf614ed41b5f",
+      "publishedAt": "2026-12-16T00:43:41Z",
+      "changelog": "Automatic rebuild with Resonite 2026.12.14.1415",
+      "releaseId": 484092104,
+      "assetKey": "484092104:887912662:140288:2026-12-16T00:43:42Z"
     },
     "resoniteplatformspoof": {
       "version": "2.0.1",
