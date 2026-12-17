@@ -169,6 +169,14 @@
             "community"
           ]
         },
+        "group": {
+          "description": "Endorsed mods only: where the mod sits on the Endorsed tab.",
+          "enum": [
+            "must_have",
+            "social",
+            "creator"
+          ]
+        },
         "category": {
           "type": "string",
           "minLength": 1

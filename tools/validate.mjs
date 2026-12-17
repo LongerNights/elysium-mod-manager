@@ -65,6 +65,7 @@ export function checkCatalog(cat) {
     if (files.has(f)) errors.push('duplicate file name ' + m.file);
     files.add(f);
     if (!cat.categories.includes(m.category)) errors.push(m.id + ': unknown category ' + m.category);
+    if (m.group && m.section !== 'endorsed') errors.push(m.id + ': only endorsed mods have a group');
     if (m.asset.startsWith('re:')) {
       try { new RegExp(m.asset.slice(3)); } catch { errors.push(m.id + ': bad asset regex'); }
     }
