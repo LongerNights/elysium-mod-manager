@@ -47,28 +47,48 @@
         "fasterfirstcasts",
         "hostcrashguard",
         "resonitemodsettings",
-        "contextmenubackoption",
         "notankcontrols",
-        "stashlight"
+        "stashlight",
+        "contextmenubackoption"
       ],
       "default": true
     },
     {
       "id": "builder",
       "name": "Builder",
-      "description": "Inspector and ProtoFlux helpers for people who build in Resonite.",
+      "description": "Everything in Performance, plus inspector, ProtoFlux and other creator tools.",
       "mods": [
+        "ikculling",
+        "contactsnolaggy",
+        "speedyimpulsevalidation",
+        "fasterfirstcasts",
+        "hostcrashguard",
+        "resonitemodsettings",
+        "notankcontrols",
+        "stashlight",
+        "contextmenubackoption",
         "componentsearchwizard",
         "custominspectors",
         "inspectorscroll",
         "showdelegates",
-        "resonitemodsettings"
+        "bonereferencehelper",
+        "cherrypick",
+        "customprotofluxbrowser",
+        "deselectowngizmos",
+        "enumdropdown",
+        "getitemlink",
+        "inspectordelegatecaller",
+        "justboundeduix",
+        "nonpersistentinspectors",
+        "numantics",
+        "resonitemetricscounter",
+        "resoniteslotinspectorcounter"
       ]
     },
     {
       "id": "minimal",
-      "name": "Minimal",
-      "description": "No mods at all.",
+      "name": "No mods",
+      "description": "Turns off every mod.",
       "mods": []
     }
   ],
