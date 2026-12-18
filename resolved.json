@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T00:05:51.930Z",
+  "generated": "2026-12-18T05:43:42.289Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.6.2.0",
@@ -1322,15 +1322,15 @@
       "assetKey": "145079664:155232606:6656:2024-03-06T15:04:58Z"
     },
     "nullableinputui": {
-      "version": "1.0.2",
-      "tag": "v1.0.2",
-      "url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.2/NullableInputUI.dll",
+      "version": "1.0.3",
+      "tag": "v1.0.3",
+      "url": "https://git.unix.dog/yosh/ResoniteNullableInputUI/releases/download/v1.0.3/NullableInputUI.dll",
       "size": 7680,
-      "sha256": "18cfe505c893d7b5ed543a0a9b859f34d7067f5f42c6f022908e4f3db2ab3fc4",
-      "publishedAt": "2026-08-30T16:34:35-07:00",
-      "changelog": "most likely fixes the bug where string inputs would occasionally not have their content UI generated",
-      "releaseId": 3498,
-      "assetKey": "3498:106:7680:2026-08-30T17:04:37-07:00"
+      "sha256": "cb117619dfe0b01dbb22778d4f8543e5ee1cdf658e7eff7d5090b7475dea39f5",
+      "publishedAt": "2026-12-17T18:33:57-08:00",
+      "changelog": "fix for Beta 2026.12.17.1160",
+      "releaseId": 3502,
+      "assetKey": "3502:111:7680:2026-12-17T18:36:14-08:00"
     },
     "numantics": {
       "version": "1.0.3",
