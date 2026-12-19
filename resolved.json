@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T05:43:42.289Z",
+  "generated": "2026-12-19T00:46:51.075Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.6.2.0",
@@ -888,7 +888,7 @@
       "size": 2050560,
       "sha256": "ae276832ebb3e610b508543ca2df686f2c1375358347f87d058b37a14a60c6f7",
       "publishedAt": "2026-12-17T21:38:10Z",
-      "changelog": "**Full Changelog**: https://github.com/resonite-modding-group/ResoniteModLoader/compare/5.0.5...5.0.6",
+      "changelog": "Rebuilt for update 2026.12.17.1160\n**Full Changelog**: https://github.com/resonite-modding-group/ResoniteModLoader/compare/5.0.5...5.0.6",
       "releaseId": 487063510,
       "assetKey": "487063510:897964721:2050560:2026-12-17T21:40:57Z"
     },
@@ -1746,7 +1746,7 @@
       "size": 86016,
       "sha256": "5cf9d250b9f9c0e7f297818652ce2bbbb8af84d0541006cc4d8e71cea49aba33",
       "publishedAt": "2026-12-17T21:38:10Z",
-      "changelog": "**Full Changelog**: https://github.com/resonite-modding-group/ResoniteModLoader/compare/5.0.5...5.0.6",
+      "changelog": "Rebuilt for update 2026.12.17.1160\n**Full Changelog**: https://github.com/resonite-modding-group/ResoniteModLoader/compare/5.0.5...5.0.6",
       "releaseId": 487063510,
       "assetKey": "487063510:897964718:86016:2026-12-17T21:40:57Z"
     },
