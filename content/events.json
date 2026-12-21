@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "events": [
+    {
+      "id": "test_elysium_poker_night",
+      "title": "Poker Night",
+      "summary": "Texas hold'em at the Elysium Casino every Friday.",
+      "description": "Take a seat at the hold'em tables. New players welcome.\n\nTester event: remove before release.",
+      "category": "games",
+      "tags": [
+        "tester",
+        "poker",
+        "weekly"
+      ],
+      "start": "2026-12-26T02:00:00Z",
+      "durationMin": 180,
+      "timeZone": "America/Chicago",
+      "recurrence": {
+        "freq": "weekly",
+        "interval": 1,
+        "byDay": [
+          "FR"
+        ],
+        "until": null,
+        "except": []
+      },
+      "where": {
+        "sessionId": "S-U-ElysiumHeadless:Blackjack",
+        "hostUserId": "U-ElysiumHeadless"
+      },
+      "host": {
+        "name": "Elysium"
+      },
+      "status": "scheduled",
+      "featured": true
+    },
+    {
+      "id": "test_elysium_vip_night",
+      "title": "VIP Night",
+      "summary": "Saturday night at the Elysium Casino for our VIPs.",
+      "description": "Our VIP night, every Saturday at the casino.\n\nTester event: remove before release.",
+      "category": "social",
+      "tags": [
+        "tester",
+        "vip",
+        "weekly"
+      ],
+      "start": "2026-12-27T02:00:00Z",
+      "durationMin": 240,
+      "timeZone": "America/Chicago",
+      "recurrence": {
+        "freq": "weekly",
+        "interval": 1,
+        "byDay": [
+          "SA"
+        ],
+        "until": null,
+        "except": []
+      },
+      "where": {
+        "sessionId": "S-U-ElysiumHeadless:Blackjack",
+        "hostUserId": "U-ElysiumHeadless"
+      },
+      "host": {
+        "name": "Elysium"
+      },
+      "status": "scheduled",
+      "featured": true
+    }
+  ]
+}

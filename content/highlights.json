@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "spotlight": [
+    "world_elysium_casino",
+    "world_elysium_fastdraw"
+  ],
+  "staffPicks": [],
+  "items": {
+    "world_elysium_casino": {
+      "kind": "world",
+      "title": "Elysium Casino",
+      "summary": "Blackjack, poker and other table games with your host, Sir Lucient.",
+      "description": "Our home world and casino. Play blackjack, Texas hold'em, craps and more, or just hang out at the bar.\n\nOpen every night at 8 pm Central.",
+      "record": "resrec:///G-Elysium-Enterprises/R-01a28ae5-2055-74b9-a849-b5535c15fb50",
+      "images": [
+        "https://assets.resonite.com/0b06b0902f2eadeca4d63c9d0afa69b9b826726a09e09ab051689f189274b6e9"
+      ],
+      "creator": {
+        "name": "Elysium Enterprises"
+      },
+      "tags": [
+        "casino",
+        "blackjack",
+        "poker",
+        "social"
+      ],
+      "sessionIds": [
+        "S-U-ElysiumHeadless:Blackjack"
+      ]
+    },
+    "world_elysium_fastdraw": {
+      "kind": "world",
+      "title": "Elysium Fastdraw",
+      "summary": "A Western town with a shooting range, mini-games, blackjack and poker.",
+      "description": "Test your draw on the range, take on the mini-games, or sit down for a hand of blackjack or poker in the saloon.",
+      "record": "resrec:///G-Elysium-Enterprises/R-01a296de-2a2b-7594-a51b-7a027505b64c",
+      "images": [
+        "https://assets.resonite.com/0ade8309f58974051918f957dd2808c77befce120a253ab4a5f6e116279171c7"
+      ],
+      "creator": {
+        "name": "Elysium Enterprises"
+      },
+      "tags": [
+        "western",
+        "fastdraw",
+        "range",
+        "games"
+      ],
+      "sessionIds": [
+        "S-U-ElysiumHeadless:Fastdraw"
+      ]
+    }
+  }
+}
