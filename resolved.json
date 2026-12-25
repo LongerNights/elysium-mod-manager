@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-19T00:46:51.075Z",
+  "generated": "2026-12-25T03:16:52.003Z",
   "entries": {
     "3ddashonscreenresonite": {
-      "version": "3.6.2.0",
-      "tag": "3.6.2.0",
-      "url": "https://github.com/rampa3/3DDashOnScreenResonite/releases/download/3.6.2.0/3DDashOnScreenResonite.dll",
-      "size": 13824,
-      "sha256": "1d0f645684cdb89c7840090d7d268538abf4a155302e7c7164b315de21636701",
-      "publishedAt": "2025-08-21T08:32:36Z",
-      "changelog": "- post Splittering update - for legacy branch, use version [3.6.1.0](https://github.com/rampa3/3DDashOnScreenResonite/releases/tag/3.6.1.0)\n\nSHA256 Checksum:\n1d0f645684cdb89c7840090d7d268538abf4a155302e7c7164b315de21636701 3DDashOnScreenResonite.dll",
-      "releaseId": 241435147,
-      "assetKey": "241435147:284722865:13824:2025-08-21T08:31:20Z"
+      "version": "3.7.1.0",
+      "tag": "3.7.1.0",
+      "url": "https://github.com/rampa3/3DDashOnScreenResonite/releases/download/3.7.1.0/3DDashOnScreenResonite.dll",
+      "size": 14848,
+      "sha256": "93061c820558e3b11b67473ab304605726b68245adb0047cecfa1d987fc071c1",
+      "publishedAt": "2026-12-25T02:11:42Z",
+      "changelog": "- Reworded some log messages & reduced verbosity\n\nSHA256 Checksum:\n93061c820558e3b11b67473ab304605726b68245adb0047cecfa1d987fc071c1  3DDashOnScreenResonite.dll",
+      "releaseId": 496832466,
+      "assetKey": "496832466:937967926:14848:2026-12-25T02:11:33Z"
     },
     "accessiblefullbodycalibrator": {
       "version": "1.0.0",
