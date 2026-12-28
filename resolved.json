@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T03:16:52.003Z",
+  "generated": "2026-12-28T01:27:23.405Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.7.1.0",
@@ -706,15 +706,15 @@
       "assetKey": "3428:24:9216:2025-08-20T17:04:41-07:00"
     },
     "fastsync": {
-      "version": "1.1.0",
-      "tag": "1.1.0",
-      "url": "https://codeberg.org/Raidriar/FastSync/releases/download/1.1.0/FastSync.dll",
+      "version": "1.1.1",
+      "tag": "1.1.1",
+      "url": "https://codeberg.org/Raidriar/FastSync/releases/download/1.1.1/FastSync.dll",
       "size": 8192,
-      "sha256": "8045d74f505989afc32ca9ff353ba9f3af25c38472a1c3702d78a70370fd06b3",
-      "publishedAt": "2026-04-23T13:10:10+02:00",
-      "changelog": "# Changes\n- The mod now unpatches when disabling the mod through the config\n  - This prevents being unable to join sessions when the mod is causing issues, even if disabled.\n# Fixes\n- Rebuilt to fix being unable to join sessions in `2026.4.23.62`",
-      "releaseId": 8723321,
-      "assetKey": "8723321:1166843:8192:2026-04-23T13:07:49+02:00"
+      "sha256": "684fb022235cfb900422f28a75bc1afbd22ce9df477f8dea52b50229917691ae",
+      "publishedAt": "2026-12-28T01:19:13+01:00",
+      "changelog": "## Changes\n- Updated from .NET 10 to .NET 11. Change by @Dominion444 in !1.\n- Tweaked patching method to improve reliability.",
+      "releaseId": 14851610,
+      "assetKey": "14851610:2491328:8192:2026-12-28T01:19:07+01:00"
     },
     "fbtcalibratorfollowhead": {
       "version": "1.0.2",
@@ -2004,15 +2004,15 @@
       "assetKey": "361937507:494331414:9728:2026-07-29T17:33:21Z"
     },
     "stresslessheadless": {
-      "version": "2.2.1",
-      "tag": "2.2.1",
-      "url": "https://codeberg.org/Raidriar/StresslessHeadless/releases/download/2.2.1/StresslessHeadless.dll",
-      "size": 24064,
-      "sha256": "0e2a5e497d45eb4e29ff3300ca382069be8eda439f9e389b7dd5110214b3e1c5",
-      "publishedAt": "2026-04-23T13:40:15+02:00",
-      "changelog": "# Fixes\n- Prevented the stress command from unpatching all mods and not just StresslessHeadless",
-      "releaseId": 8723519,
-      "assetKey": "8723519:1166894:24064:2026-04-23T13:40:02+02:00"
+      "version": "2.2.2",
+      "tag": "2.2.2",
+      "url": "https://codeberg.org/Raidriar/StresslessHeadless/releases/download/2.2.2/StresslessHeadless.dll",
+      "size": 23552,
+      "sha256": "2aaa860bb5ec1bbe98a5297b6e4c25872170179ce7094d8db04ccfcfc5af8693",
+      "publishedAt": "2026-12-28T01:09:59+01:00",
+      "changelog": "## Changes\n- Updated from .NET 10 to .NET 11. Change by @Dominion444 in !2.",
+      "releaseId": 14850179,
+      "assetKey": "14850179:2490938:23552:2026-12-28T01:09:40+01:00"
     },
     "svgimporter": {
       "version": "2.0.2",
