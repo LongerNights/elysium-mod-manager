@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T01:27:23.405Z",
+  "generated": "2026-12-30T19:48:46.661Z",
   "entries": {
     "3ddashonscreenresonite": {
       "version": "3.7.1.0",
@@ -1454,15 +1454,15 @@
       "assetKey": "157529106:170204700:11776:2024-05-26T17:57:01Z"
     },
     "protofluxoverhaul": {
-      "version": "1.5.2",
-      "tag": "1.5.2",
-      "url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.5.2/ProtoFluxOverhaul.dll",
-      "size": 137728,
-      "sha256": "eb18a12eaabcfec5d65cadae51200ec3900abb31d4b6568a14fe24466f6fec3a",
-      "publishedAt": "2026-09-07T23:47:20Z",
-      "changelog": "- Fixed the RML assembly loading error.\n- Fixed Node Create, Node Grab, Wire Grab and Connect sounds not playing properly. #29\n- Fixed sounds only playing on the second interaction.\n- Fixed sound caching after switching sessions or changing sound URLs. #34\n- Added a wire dragging sound with changing pitch and playback speed (audible during slow movement, pauses when still, max 2x).\n- Materials, textures and sprites are now shared from __TEMP/ProtoFluxOverhaul to reduce duplicated assets. #35 \n- ",
-      "releaseId": 384363414,
-      "assetKey": "384363414:549541519:137728:2026-09-07T23:46:43Z"
+      "version": "1.6.0",
+      "tag": "1.6.0",
+      "url": "https://github.com/DexyThePuppy/ProtoFluxOverhaul/releases/download/1.6.0/ProtoFluxOverhaul.dll",
+      "size": 386048,
+      "sha256": "02e959372d43ef13d76627ddeb5a307991679a8499da1e71384c5613f1560f0a",
+      "publishedAt": "2026-12-30T16:06:52Z",
+      "changelog": "- Added presets for a complete look. You can also favorite individual node, wire, connector, sound and particle templates.\n- Added flat and Tube styles. Spawn a template, edit it and save your own version.\n- Added traveling wire pulses and connector flashes. Pulses travel in sequence by default.\n- Pulses can use your profile picture when you have no wire favorite.\n- Added the Dev Tool’s animated 3D outline around the nodes you select. Only you see it.\n- Added Connector Height. Set it to 0.5 for ",
+      "releaseId": 504176019,
+      "assetKey": "504176019:972647229:386048:2026-12-30T16:06:31Z"
     },
     "questpromodule": {
       "version": "2.2.0",
